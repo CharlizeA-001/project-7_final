@@ -1,0 +1,107 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Welcome to Coffin Florals.| Charlize Angeles 2026</title>
+<link href="styles.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+<wrapper>
+  <section id="bansect2">
+    <div class= "banner">
+      <div class= "banner_img"> <img src="imgs/purple florals banner.png" width="1920" height="210" alt=""/>
+        <div class= "banner_overlay">
+          <header>Coffin Florals</header>
+          <h2> Special bouqets for alternative  events </h2>
+        </div>
+      </div>
+    </div>
+    <br>
+  </section>
+  <main>
+    <section id= "welcometxt2">
+      <h1 class= "mainh1"> Welcome!</h1>
+      <h2 class= "mainh2"> Please fill out these forms to complete your order!</h2>
+            </section>
+
+        <form action="confirm.html"> 
+      <section id= "formcontent1">
+          <div class="salutations">
+          <label>Salutations</label>
+          <select id="sal_txt" required="required">
+              <option value="0">Salutations</option>
+              <option value="1">Mr</option>
+              <option value="2">Mrs</option>
+              <option value="3">Miss</option>
+              <option value="4">Ms</option>
+              <option value="5">None</option>
+              </select>
+          </div>
+          
+        <div class= "First">
+              <label>First Name</label>
+              <input id="first_name_txt" name="firstname_text" type="text" placeholder="first name" required="required">
+          </div>
+          <div class= "Last"> 
+          <label>Last Name</label>
+          <input id="last_name_txt" name="lastname_text" type="text"  placeholder="last name" required="required">
+              </div>
+          <div class= "date">
+              <label> BirthDate</label>
+              <input id="birthdate" name="birth" type= "date" required="required">
+          </div>
+          <div class= "pri_nn">
+              <label> Primary phone number</label>
+              <input id="primary" name= "phonehumber" type= "text" required= "required" pattern="[0-9]{3}[\-][0-9]{3}[\-][0-9]{4}" placeholder= "777-888-9999" title="Please use format 000-000-0000">
+          </div>
+        <div class="address"><label>Address</label>
+            <input id="addy1" name="pri_addy" type="text" required= "required" placeholder= "Enter street address">
+            <br>
+          <label> additional address</label>
+            <input id="addy2" name="opt_addy" type= "text" required= "false" placeholder="Apt. , Unit # or Floor #">
+          </div>
+      </section>
+            <section id= "formcontent2">
+              <div class= "city">
+                <label>City</label>
+                    <input id="city_txt" name="c_t" type="text" required="required" placeholder= "City name">
+                </div>
+                <div class= "state">
+                    <label> State </label>
+                 <select id= "state_txt" name="state_text" required="required">
+                     <option value="0" selected="select"> select state</option>
+                     <option value="FL">Florida</option>
+                     <option value="NY">New York</option>
+                     <option value="GA">Georiga</option>
+                     <option value="SC"> South Carolina</option>
+                    </select>
+                </div>
+                <div class="zip">
+                    <label>Zip code</label>
+                <input id="zipcode_txt" name="zipcode_txt" type="text" required= "required" placeholder= "Enter Zipcode" pattern="[0-9]{5}">
+                </div>
+                <div class= "email">
+                <label>Email </label>
+                <input id="email_txt" name="email_txt"  type="email" placeholder="Example@email.com" >
+                </div>
+                <div class = "passwords">
+                    <label> password</label>
+                    <input id= "pass1" type="password" required="required" placeholder="Must contain 6-12 uppercase and or lowercase letters and or numbers" pattern="[0-9A-Za-z] {6-12}">
+                    <br>
+                  <label> Confirm Password </label>
+                    <input id="pass2" type="password" required="required" placeholder="Must match original password">
+                </div>
+                <div class = "terms_cond">
+                <label> I Agree to the Terms and Conditions.</label>
+                    <input id="tac_txt" name="tac_txt" type="checkbox" required="required">
+                </div>
+            </section>
+          <input id="submit_btn" name="submit_btn" type="submit" value="Create Account">
+        </form>
+  </main>
+    <br>
+  <footer><p>© 2026, Charlize Angeles. This is a fictitious web page created solely for the purpose of education and training. All products and people associated with this web page are also fictitious. Any resemblance to real brands, products, or people is purely coincidental. Information provided about the product is also fictitious and should not be construed to be representative of actual products on the market in a similar product category.</p></footer>
+</wrapper>
+</body>
+</html>
